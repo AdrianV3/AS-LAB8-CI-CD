@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: front-web-deployment
+
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      componente: front-web
+
+  template:
+    metadata:
+      name: front-web-pod
+      labels:
+        componente: front-web
+    spec:
+      containers:
+      - name: front-web-pod-lab8
+        image: adrianv3/as-laboratorio-8-web:v2
+        ports:
+          - containerPort: 5000
+

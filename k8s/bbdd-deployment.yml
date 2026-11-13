@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: bbdd-deployment
+
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      componente: bbdd
+
+  template:
+    metadata:
+      name: bbdd-pod
+      labels:
+        componente: bbdd
+    spec:
+      containers:
+      - name: bbdd-pod-lab8
+        image: redis:alpine
+        ports:
+          - containerPort: 6379
+
