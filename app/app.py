@@ -16,5 +16,4 @@ def get_hit_count():
 @app.route('/')
 def hello():
     count = get_hit_count()
-    return 'Nueva Catacterística! Este sitio se ha visitado {} veces.\n'.format(count)
-
+    return 'Nueva Característica de verdad de la buena! Este sitio se ha visitado {} veces.\n'.format(count)
