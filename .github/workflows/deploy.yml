@@ -53,10 +53,10 @@ jobs:
       # Desplegar app en Kubernetes
       - name: Deploy to Kubernetes
         run: |
-          kubectl apply -f front-web-deployment.yml
-          kubectl apply -f bbdd-deployment.yml
-          kubectl apply -f bbdd-clusterip.yml
-          kubectl apply -f front-web-loadbalancer.yml
+          kubectl apply -f k8s/front-web-deployment.yml
+          kubectl apply -f k8s/bbdd-deployment.yml
+          kubectl apply -f k8s/bbdd-clusterip.yml
+          kubectl apply -f k8s/front-web-loadbalancer.yml
 
       # Comprobar
       - name: Check deployment
