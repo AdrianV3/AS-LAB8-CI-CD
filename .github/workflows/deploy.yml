@@ -39,7 +39,7 @@ jobs:
         uses: google-github-actions/auth@v3
         with:
           project_id: as-2027
-          workload_identity_provider: /projects/2460386289/locations/global/workloadIdentityPools/lab8-as-ci-cd/providers/github-actions-provider 
+          workload_identity_provider: projects/2460386289/locations/global/workloadIdentityPools/lab8-as-ci-cd/providers/github-actions-provider 
           service_account: cuenta-lab8-as-ci-cd@as-2027.iam.gserviceaccount.com 
 
       # Kubernetes
