@@ -46,7 +46,7 @@ jobs:
       - name: Get GKE credentials
         uses: google-github-actions/get-gke-credentials@v3
         with:
-          cluster_name: cluster-lab-8
+          cluster_name: cluster-lab8-as
           location: europe-west2
           project_id: as-2027
 
