@@ -18,6 +18,7 @@ spec:
     spec:
       containers:
       - name: front-web-pod-lab8
+        imagePullPolicy: allways
         image: adrianv3/as-laboratorio-8-web:v2
         ports:
           - containerPort: 5000
